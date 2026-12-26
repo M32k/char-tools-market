@@ -1,0 +1,12 @@
+{
+  "name": "char-tools-market",
+  "description": "글자 수 도구 모음",
+  "owner": { "name": "M32k" },
+  "plugins": [
+    {
+      "name": "char-tools",
+      "source": "./plugins/char-tools",
+      "description": "글자 수 맞추기 스킬, 글자 수 세기 MCP 서버, 완료 알림 훅"
+    }
+  ]
+}
